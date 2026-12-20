@@ -1,0 +1,5 @@
+interface:
+  display_name: "Full Send DashyNMS Mobile"
+  short_description: "Build, simulate, review and squash-merge DashyNMS Mobile changes"
+policy:
+  allow_implicit_invocation: true
