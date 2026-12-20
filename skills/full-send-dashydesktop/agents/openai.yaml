@@ -1,0 +1,5 @@
+interface:
+  display_name: "Full Send DashyNMS Desktop"
+  short_description: "Build, test, review and squash-merge DashyNMS Desktop changes"
+policy:
+  allow_implicit_invocation: true
