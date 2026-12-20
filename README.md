@@ -42,7 +42,7 @@ User-invoked skills run when you explicitly request them. Model-invoked skills c
 
 - **[setup-agent-skills](skills/setup-agent-skills/SKILL.md)**: Link this repository's skills into Claude Code and Codex on the current computer, preserving existing skills and reporting conflicts.
 - **[repo-workflow](skills/repo-workflow/SKILL.md)**: Apply the shared conventions for repository changes, commits, issues, PRs, merges and releases, while respecting each repository's own rules.
-- **[full-send-dashymobile](skills/full-send-dashymobile/SKILL.md)**: Build, simulate, review and squash-merge changes in the DashyNMS Mobile repository across iPhone Duo, iPhone 18 and iPad (A16).
+- **[full-send-dashymobile](skills/full-send-dashymobile/SKILL.md)**: Build, simulate, review and squash-merge changes in the DashyNMS Mobile repository across iPhone Duo, iPhone 18 Pro and iPad (A16).
 - **[writing-for-agents](skills/writing-for-agents/SKILL.md)**: Write skills, `AGENTS.md`, `CLAUDE.md` and supporting agent documentation with clear triggers, steps and completion criteria.
 - **[unslop](skills/unslop/SKILL.md)**: Edit writing to remove AI tells while preserving its meaning and intended tone.
 - **[librenms-os-support](skills/librenms-os-support/SKILL.md)**: Add or improve device OS support in a LibreNMS checkout, including detection, discovery, vendor MIBs and SNMP test fixtures.

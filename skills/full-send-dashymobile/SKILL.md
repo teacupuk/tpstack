@@ -19,7 +19,7 @@ Solve the requested issue or group of issues, and only those. This mandate overr
 
 1. Read every target issue in full, including comments and linked material. If no issue exists, follow the repository's issue rule in `CLAUDE.md` before opening a PR. Write down the acceptance criteria for each issue you will test against.
 2. Read the repository's conventions (`CLAUDE.md`, `AGENTS.md`, `docs/DEVELOPMENT.md`, `docs/DESIGN.md` and any linked docs for the area you touch) and follow them.
-3. Verify that these simulators exist on this machine: **iPhone Duo**, **iPhone 18** and **iPad (A16)**. If any is missing, stop and report it rather than substituting another device.
+3. Verify that these simulators exist on this machine: **iPhone Duo**, **iPhone 18 Pro** and **iPad (A16)**. If any is missing, stop and report it rather than substituting another device.
 4. For UI changes, where possible create A and B mockups of the affected screens using the `impeccable` skill and present them to the user to pick the winning design. Use the chosen mockup as the intended design for the build loop.
 5. Ask all clarifying questions now, before entering the build loop. Once the loop starts, run autonomously and stop only if blocked on something only the user can provide, or if the requested issues cannot be solved in one mobile PR.
 
