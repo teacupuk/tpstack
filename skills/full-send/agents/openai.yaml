@@ -1,0 +1,5 @@
+interface:
+  display_name: "Full Send"
+  short_description: "Build, verify, review and squash-merge a change in any repository"
+policy:
+  allow_implicit_invocation: false

@@ -36,6 +36,7 @@ User-invoked skills run when you explicitly request them. Model-invoked skills c
 
 ### User-invoked
 
+- **[full-send](skills/full-send/SKILL.md)**: Take a change in any repository from first read to squash merge: build, verify, agent review, PR and CI. Invoking it authorises the merge.
 - **[repo-docs](skills/repo-docs/SKILL.md)**: Set up or reorganise a repository's README, developer guide and agent instructions. Use it when establishing documentation or reviewing how existing docs fit together.
 
 ### Model-invoked
