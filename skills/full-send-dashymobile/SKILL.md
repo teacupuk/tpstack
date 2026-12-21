@@ -32,7 +32,7 @@ Repeat until the exit criteria below are met. For strictly non-UI changes that d
 1. **Program.** Make the smallest change that satisfies the acceptance criteria, matches the chosen UI design (when applicable) or resolves open accepted findings.
 2. **Test and simulate.** Run the relevant tests and checks. Build and run the app on all three simulators and exercise the affected flows, using the device tools when available. On **iPhone Duo**, test all four poses: outside portrait, outside landscape, inside portrait and inside landscape.
 3. **Check the UI.** Capture screenshots of the affected screens on all three simulators, including all four **iPhone Duo** poses, and review them with the `impeccable` skill.
-4. **Agent review.** Launch a fresh **Sonnet 5.5** agent at **medium effort**. Give it the target issues, the acceptance criteria, the chosen UI design (when applicable), the diff, the screenshots and the primary mandate, and ask it to review both code and UI. If that model is unavailable, stop and ask.
+4. **Agent review.** Launch a fresh **Sonnet 5.6** agent at **medium effort**. Give it the target issues, the acceptance criteria, the chosen UI design (when applicable), the diff, the screenshots and the primary mandate, and ask it to review both code and UI. If that model is unavailable, stop and ask.
 5. **Triage.** Mark each finding as `fix` or `push back`, with a short reason. If any finding is marked `fix`, return to step 1.
 
 **Exit when:** every acceptance criterion is verified on all three simulators (including all four iPhone Duo poses), relevant tests and checks pass, and no accepted finding remains open. Keep rejected findings closed unless new evidence appears.
